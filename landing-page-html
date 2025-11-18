@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="'viewport" content="width=device-width, intial-scale 1.0" />
+      <title>Fabian's Landing Page</title>
+      <link rel="stylesheet" href="Landing Page.CSS" />
+    </head>
+  </head>
+  <body>
+    <div class="main-container">
+      <nav class="nav-container">
+        <ul class="nav-items">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Me</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <section class="hero">
+        <h1>Welcome to My Portfolio</h1>
+        <p>
+          I design and develop responsive websites tailored to real users. From
+          concept to launch, I focus on clarity, speed, and seamless
+          interaction.
+        </p>
+        <div class="image-container">
+          <img src="image/StockCake-Cheerful_Yellow_Character_1763358779.jpg" />
+        </div>
+      </section>
+      <section class="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+          <div class="project">
+            <img
+              src="image/StockCake-minions_Images_and_Photos_1763358944.jpg"
+            />
+            <div class="project-content">
+              <h3>Project 1</h3>
+              <p>
+                Lunaria vensol tiramek forentis avalen praisu venlorum deta,
+                mivora lentis quaro delun fersita navem sulorin vola. Quentari
+                visun dravemo talis envaru metis fravon silentra dorem kiva
+                lantos vira semet.
+              </p>
+            </div>
+          </div>
+          <div class="project">
+            <img
+              src="image/StockCake-minion_Images_and_Photos_1763359521.jpg"
+            />
+            <div class="project-content">
+              <h3>Project 2</h3>
+              <p>
+                Lunaria vensol tiramek forentis avalen praisu venlorum deta,
+                mivora lentis quaro delun fersita navem sulorin vola. Quentari
+                visun dravemo talis envaru metis fravon silentra dorem kiva
+                lantos vira semet.
+              </p>
+            </div>
+          </div>
+          <div class="project">
+            <img
+              src="image/StockCake-Cheerful_Yellow_Character_1763358289.jpg"
+            />
+            <div class="project-content">
+              <h3>Project 3</h3>
+              <p>
+                Lunaria vensol tiramek forentis avalen praisu venlorum deta,
+                mivora lentis quaro delun fersita navem sulorin vola. Quentari
+                visun dravemo talis envaru metis fravon silentra dorem kiva
+                lantos vira semet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <div class="footer-info">
+        <p>
+          <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> |
+          <a href="#">Contact Us</a>
+        </p>
+        <p>@ 2024 My Portfolio. All Rights Reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>
